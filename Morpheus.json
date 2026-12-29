@@ -1,0 +1,14 @@
+{
+  "id": "Morpheus",
+  "name": "莫菲丝",
+  "author": "xiaox",
+  "description": "莫菲丝：以美梦、噩梦、卡尔顿与月光为核心机制的角色模组。",
+  "version": "v0.1.0",
+  "min_game_version": "0.115.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.4.10"}
+  ],
+  "affects_gameplay": true
+}
